@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "remoteble-agent" do
-  version "0.16.1"
-  sha256 "cbb31745ad1b4671039f1093259ae981e7076e48eadeec8a9179ba90b646aae9"
+  version "0.17.0"
+  sha256 "6e07953dd1405e2791cfeab8f81f3e80c5423c1cb222e610f321a26f7da79bce"
 
   url "https://github.com/Yahia-Mohammad/remote-ble/releases/download/v#{version}/remoteble-agent-rs-macos-universal.app.zip"
   name "RemoteBLE Agent"
